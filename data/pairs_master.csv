@@ -1,0 +1,71 @@
+pair_id,role,split,region,department,lat,lon,year_attack,year_before,year_after,matched_to,location_name
+PAIR_001,attack,train,Tillaberi,Ouallam department,15.2276,3.0014,2020,2019,2021,PAIR_002,Chinagodrar village
+PAIR_002,control,train,Tillaberi,Ouallam department,14.54881,3.679,2020,2019,2021,PAIR_001,Control_Tillaberi
+PAIR_003,attack,train,Tillaberi,Tera department,13.9699,0.54824,2024,2023,2025,PAIR_004,Chatoumane village
+PAIR_004,control,train,Tillaberi,Tera department,14.2994,3.5523,2024,2023,2025,PAIR_003,Control_Tillaberi
+PAIR_005,attack,train,Tillaberi,Tera department,14.53273,0.23165,2021,2020,2022,PAIR_006,Fantio village
+PAIR_006,control,train,Tillaberi,Tera department,13.70738,0.69783,2021,2020,2022,PAIR_005,Control_Tillaberi
+PAIR_007,attack,train,Tillaberi,Tillabéri department,15.23139,1.31417,2019,2018,2020,PAIR_008,I-n-Atès military camp
+PAIR_008,control,train,Tillaberi,Tillabéri department,14.86525,3.05127,2019,2018,2020,PAIR_007,Control_Tillaberi
+PAIR_009,attack,train,Tillaberi,Ouallam department,14.82977,1.81228,2021,2020,2022,PAIR_010,Tiombango village
+PAIR_010,control,train,Tillaberi,Ouallam department,14.06054,2.04382,2021,2020,2022,PAIR_009,Control_Tillaberi
+PAIR_011,attack,test_in,Tillaberi,Filingué department,15.1805,3.6974,2020,2019,2021,PAIR_012,Tamalaoulaout village
+PAIR_012,control,test_in,Tillaberi,Filingué department,13.68988,2.90087,2020,2019,2021,PAIR_011,Control_Tillaberi
+PAIR_013,attack,train,Tillaberi,Tera department,14.65448,0.53297,2024,2023,2025,PAIR_014,Téguey town
+PAIR_014,control,train,Tillaberi,Tera department,14.80554,2.47879,2024,2023,2025,PAIR_013,Control_Tillaberi
+PAIR_015,attack,train,Tillaberi,Tera department,13.50257,1.28688,2024,2023,2025,PAIR_016,Tyawa village
+PAIR_016,control,train,Tillaberi,Tera department,14.00299,2.76306,2024,2023,2025,PAIR_015,Control_Tillaberi
+PAIR_017,attack,train,Tillaberi,Tera department,13.66766,1.15102,2022,2021,2023,PAIR_018,Waraou village
+PAIR_018,control,train,Tillaberi,Tera department,13.80357,0.8261,2022,2021,2023,PAIR_017,Control_Tillaberi
+PAIR_019,attack,train,Tillaberi,Ouallam department,15.13085,2.99608,2021,2020,2022,PAIR_020,Darey-Dey Tinni village
+PAIR_020,control,train,Tillaberi,Ouallam department,14.55769,3.88349,2021,2020,2022,PAIR_019,Control_Tillaberi
+PAIR_021,attack,train,Tillaberi,Ouallam department,14.90594,1.77657,2021,2020,2022,PAIR_022,Zerma Dare village
+PAIR_022,control,train,Tillaberi,Ouallam department,14.36842,2.55596,2021,2020,2022,PAIR_021,Control_Tillaberi
+PAIR_023,attack,train,Tillaberi,Tillabéri department,14.73075,0.91739,2020,2019,2021,PAIR_024,Ayorou town
+PAIR_024,control,train,Tillaberi,Tillabéri department,14.1323,0.58934,2020,2019,2021,PAIR_023,Control_Tillaberi
+PAIR_025,attack,val,Tillaberi,Torodi department,12.93599,1.80353,2024,2023,2025,PAIR_026,Niakatiré village
+PAIR_026,control,val,Tillaberi,Torodi department,13.21832,2.54354,2024,2023,2025,PAIR_025,Control_Tillaberi
+PAIR_027,attack,train,Tillaberi,Tera department,13.43261,1.14274,2024,2023,2025,PAIR_028,Bouloun Djounga village
+PAIR_028,control,train,Tillaberi,Tera department,13.76432,2.15732,2024,2023,2025,PAIR_027,Control_Tillaberi
+PAIR_029,attack,train,Tillaberi,Tillabéri department,14.62664,0.97082,2023,2022,2024,PAIR_030,Kandadji village
+PAIR_030,control,train,Tillaberi,Tillabéri department,13.30962,2.43631,2023,2022,2024,PAIR_029,Control_Tillaberi
+PAIR_031,attack,train,Tillaberi,Tillabéri department,14.31525,1.3008,2024,2023,2025,PAIR_032,Dangala village
+PAIR_032,control,train,Tillaberi,Tillabéri department,15.29312,3.81071,2024,2023,2025,PAIR_031,Control_Tillaberi
+PAIR_033,attack,train,Tillaberi,Ouallam department,15.17591,2.59973,2021,2020,2022,PAIR_034,I-n-Tousa village
+PAIR_034,control,train,Tillaberi,Ouallam department,13.82363,0.66474,2021,2020,2022,PAIR_033,Control_Tillaberi
+PAIR_035,attack,train,Tillaberi,Tera department,13.4264,1.243,2024,2023,2025,PAIR_036,Libiri village
+PAIR_036,control,train,Tillaberi,Tera department,14.10752,3.00667,2024,2023,2025,PAIR_035,Control_Tillaberi
+PAIR_037,attack,val,Tillaberi,Say department,12.93369,1.94992,2024,2023,2025,PAIR_038,Kolo village
+PAIR_038,control,val,Tillaberi,Say department,14.95406,0.98362,2024,2023,2025,PAIR_037,Control_Tillaberi
+PAIR_039,attack,train,Tillaberi,Tillabéri department,14.58284,1.12068,2021,2020,2022,PAIR_040,Guegorou village
+PAIR_040,control,train,Tillaberi,Tillabéri department,14.70678,3.09317,2021,2020,2022,PAIR_039,Control_Tillaberi
+PAIR_041,attack,train,Tillaberi,Ouallam department,15.10698,2.5248,2021,2020,2022,PAIR_042,Dey Koukou village
+PAIR_042,control,train,Tillaberi,Ouallam department,12.28755,2.30908,2021,2020,2022,PAIR_041,Control_Tillaberi
+PAIR_043,attack,train,Tillaberi,Tillabéri department,14.7284,1.28608,2021,2020,2022,PAIR_044,Tem village
+PAIR_044,control,train,Tillaberi,Tillabéri department,13.85359,2.35946,2021,2020,2022,PAIR_043,Control_Tillaberi
+PAIR_045,attack,train,Tillaberi,Tera department,14.19963,0.93037,2024,2023,2025,PAIR_046,Kokourou village
+PAIR_046,control,train,Tillaberi,Tera department,14.32938,1.74178,2024,2023,2025,PAIR_045,Control_Tillaberi
+PAIR_047,attack,train,Tillaberi,Tera department,14.30756,0.75321,2024,2023,2025,PAIR_048,Doungourou village
+PAIR_048,control,train,Tillaberi,Tera department,14.50468,1.71876,2024,2023,2025,PAIR_047,Control_Tillaberi
+PAIR_049,attack,val,Tillaberi,Say department,12.85764,1.3262,2023,2022,2024,PAIR_050,Boni village
+PAIR_050,control,val,Tillaberi,Say department,14.37882,3.63793,2023,2022,2024,PAIR_049,Control_Tillaberi
+PAIR_051,attack,train,Tillaberi,Ouallam department,14.76055,2.3214,2020,2019,2021,PAIR_052,Mogodyougou village
+PAIR_052,control,train,Tillaberi,Ouallam department,13.92381,3.45723,2020,2019,2021,PAIR_051,Control_Tillaberi
+PAIR_053,attack,test_in,Tillaberi,Filingué department,14.9575,3.7864,2018,2017,2019,PAIR_054,Agay village
+PAIR_054,control,test_in,Tillaberi,Filingué department,14.15522,3.44288,2018,2017,2019,PAIR_053,Control_Tillaberi
+PAIR_055,attack,train,Tillaberi,Tera department,14.20723,0.78564,2024,2023,2025,PAIR_056,Diblo village
+PAIR_056,control,train,Tillaberi,Tera department,14.07455,2.47763,2024,2023,2025,PAIR_055,Control_Tillaberi
+PAIR_057,attack,test_in,Tillaberi,Filingué department,14.6391,3.27,2024,2023,2025,PAIR_058,Takousa village
+PAIR_058,control,test_in,Tillaberi,Filingué department,13.88551,2.07274,2024,2023,2025,PAIR_057,Control_Tillaberi
+PAIR_059,attack,test_in,Tillaberi,Filingué department,15.38778,3.57222,2022,2021,2023,PAIR_060,Ekrafane village
+PAIR_060,control,test_in,Tillaberi,Filingué department,14.50602,2.57298,2022,2021,2023,PAIR_059,Control_Tillaberi
+PAIR_061,attack,test_dosso,Dosso,Gaya departement,12.84369,3.59947,2024,2023,2025,PAIR_062,Tombo village
+PAIR_062,control,test_dosso,Dosso,Gaya departement,12.99656,3.44401,2024,2023,2025,PAIR_061,Control_Dosso
+PAIR_063,attack,test_dosso,Dosso,Gaya departement,11.88217,3.39753,2024,2023,2025,PAIR_064,Border bridge between Benin and Niger
+PAIR_064,control,test_dosso,Dosso,Gaya departement,13.60713,3.88445,2024,2023,2025,PAIR_063,Control_Dosso
+PAIR_065,attack,test_dosso,Dosso,Dogondoutchi department,13.85024,4.04662,2019,2018,2020,PAIR_066,Bagadji village
+PAIR_066,control,test_dosso,Dosso,Dogondoutchi department,14.05183,3.75738,2019,2018,2020,PAIR_065,Control_Dosso
+PAIR_067,attack,test_dosso,Dosso,Dogondoutchi department,14.05976,4.35324,2019,2018,2020,PAIR_068,Dogon Kiria village
+PAIR_068,control,test_dosso,Dosso,Dogondoutchi department,14.15907,3.95341,2019,2018,2020,PAIR_067,Control_Dosso
+PAIR_069,attack,test_dosso,Dosso,Dogondoutchi department,13.69742,4.08215,2020,2019,2021,PAIR_070,Dogondoutchi department
+PAIR_070,control,test_dosso,Dosso,Dogondoutchi department,13.17936,2.73463,2020,2019,2021,PAIR_069,Control_Dosso
