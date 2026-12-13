@@ -1,0 +1,5 @@
+,Dice,Dice,IoU,IoU,Precision,Precision,Recall,Recall,FalseChange,FalseChange,HD95_m,HD95_m
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+method,,,,,,,,,,,,
+CVA+Otsu,0.094,0.15,0.057,0.096,0.075,0.134,0.764,0.29,0.304,0.113,inf,
+PCA+k-means,0.089,0.135,0.052,0.083,0.068,0.12,0.783,0.266,0.377,0.101,inf,
