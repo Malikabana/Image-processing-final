@@ -76,7 +76,7 @@ class OSCDCrops(Dataset):
     def __init__(self, split="train", crops_per_pair=20):
         self.base = OSCD(root=str(ROOT / "data" / "oscd"),
                          bands=["B02", "B03", "B04", "B08", "B11", "B12"],
-                         split=split)
+                         split=split, download=True)
         self.crops_per_pair = crops_per_pair
 
     def __len__(self):
