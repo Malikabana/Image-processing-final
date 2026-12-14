@@ -10,3 +10,5 @@ venv/
 paper/
 .ai/
 docs/
+masks/
+figures/
