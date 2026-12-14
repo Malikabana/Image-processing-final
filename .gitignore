@@ -7,3 +7,6 @@ venv/
 *.egg-info/
 
 .aidata/oscd/
+paper/
+.ai/
+docs/
