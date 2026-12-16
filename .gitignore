@@ -6,9 +6,6 @@ __pycache__/
 venv/
 *.egg-info/
 
-.aidata/oscd/
-paper/
-.ai/
-docs/
-masks/
 figures/
+models/
+results.csv
